@@ -55,7 +55,7 @@ questions = [
     }
 ]
 
-# ✅ Main Quiz App Class
+
 class QuizApp:
     def __init__(self, root):
         self.root = root
@@ -76,7 +76,7 @@ class QuizApp:
 
     def build_ui(self):
 
-        # 🔷 Title Label
+      
         self.title_label = tk.Label(
             self.root,
             text="🧠 Python Quiz Game",
@@ -86,7 +86,7 @@ class QuizApp:
         )
         self.title_label.pack(pady=15)
 
-        # 🔷 Progress Label
+       
         self.progress_label = tk.Label(
             self.root,
             text="",
@@ -96,7 +96,7 @@ class QuizApp:
         )
         self.progress_label.pack()
 
-        # 🔷 Score Label
+       
         self.score_label = tk.Label(
             self.root,
             text="Score: 0",
@@ -106,7 +106,7 @@ class QuizApp:
         )
         self.score_label.pack()
 
-        # 🔷 Question Box
+      
         self.question_frame = tk.Frame(
             self.root,
             bg="#313244",
@@ -126,7 +126,7 @@ class QuizApp:
         )
         self.question_label.pack()
 
-        # 🔷 Options Frame
+       
         self.options_frame = tk.Frame(self.root, bg="#1e1e2e")
         self.options_frame.pack(pady=10)
 
@@ -158,7 +158,7 @@ class QuizApp:
         )
         self.feedback_label.pack(pady=5)
 
-        # 🔷 Next Button
+       
         self.next_button = tk.Button(
             self.root,
             text="Next ➡",
