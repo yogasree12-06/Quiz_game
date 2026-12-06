@@ -64,13 +64,13 @@ class QuizApp:
         self.root.configure(bg="#1e1e2e")
         self.root.resizable(False, False)
 
-        # Variables
+        
         self.current_question = 0
         self.score = 0
         self.selected_answer = tk.StringVar()
         self.total_questions = len(questions)
 
-        # Build UI
+       
         self.build_ui()
         self.load_question()
 
