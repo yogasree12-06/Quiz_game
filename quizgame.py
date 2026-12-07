@@ -148,7 +148,7 @@ class QuizApp:
             btn.grid(row=i, column=0, sticky="w", padx=30, pady=5)
             self.option_buttons.append(btn)
 
-        # 🔷 Feedback Label
+        
         self.feedback_label = tk.Label(
             self.root,
             text="",
@@ -174,11 +174,11 @@ class QuizApp:
         self.next_button.pack(pady=10)
 
     def load_question(self):
-        # Clear previous state
+       
         self.selected_answer.set(None)
         self.feedback_label.config(text="")
 
-        # Get current question
+       
         q = questions[self.current_question]
 
         # Update progress and score
